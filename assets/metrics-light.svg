@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Verified Engineering Highlights">
+  <!-- Card 1 -->
+  <rect x="0.75" y="0.75" width="214.5" height="106.5" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect x="16" y="0.75" width="44" height="2.5" rx="1.25" fill="#0969DA"/>
+  <text x="108" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.0" fill="#57606A">SKY130HD PLACEMENT</text>
+  <text x="108" y="65" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1F2328">95.2 MHz</text>
+  <text x="108" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#1A7F37">+0.49 ns setup · +0.20 ns hold</text>
+
+  <!-- Card 2 -->
+  <rect x="228.75" y="0.75" width="214.5" height="106.5" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect x="244" y="0.75" width="44" height="2.5" rx="1.25" fill="#1A7F37"/>
+  <text x="336" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.0" fill="#57606A">RTL VERIFICATION</text>
+  <text x="336" y="65" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1F2328">0 / 512</text>
+  <text x="336" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#57606A">ModelSim &amp; Icarus mismatches</text>
+
+  <!-- Card 3 -->
+  <rect x="456.75" y="0.75" width="214.5" height="106.5" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect x="472" y="0.75" width="44" height="2.5" rx="1.25" fill="#0969DA"/>
+  <text x="564" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.0" fill="#57606A">STM32F446RE DAC DMA</text>
+  <text x="564" y="65" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1F2328">1 MHz</text>
+  <text x="564" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#57606A">LFM · Geometric · Barker-7</text>
+
+  <!-- Card 4 -->
+  <rect x="684.75" y="0.75" width="214.5" height="106.5" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect x="700" y="0.75" width="44" height="2.5" rx="1.25" fill="#1A7F37"/>
+  <text x="792" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.0" fill="#57606A">MOKU:GO LOCK-IN 1F/2F</text>
+  <text x="792" y="65" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1F2328">0.60 cyc/s</text>
+  <text x="792" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#57606A">100 Hz ramp · 800 Hz LPF</text>
+</svg>
