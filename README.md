@@ -24,6 +24,8 @@
   <a href="https://www.amd.com/en/products/adaptive-socs-and-fpgas.html"><img src="https://img.shields.io/badge/FPGA_%2F_Basys3-161B22?style=flat-square&logo=amd&logoColor=white" alt="FPGA / Basys3" /></a>
   <a href="https://github.com/og-adi/cogniband"><img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /></a>
   <a href="https://docs.ros.org/"><img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" /></a>
+  <a href="https://riscv.org/"><img src="https://img.shields.io/badge/RISC--V-283272?style=flat-square&logo=riscv&logoColor=white" alt="RISC-V" /></a>
+  <a href="https://learn.nvidia.com/certificates?id=k1jQ-IQBRjeo6XBm7DwIPg"><img src="https://img.shields.io/badge/Jetson_Nano-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Jetson Nano" /></a>
 </p>
 
 <p align="center">
@@ -160,17 +162,32 @@
 
 ---
 
-### Certifications
+### Certifications & Honors
 
 <p align="center">
   <img src="https://img.shields.io/badge/Intel-Semiconductor_Mission-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel Semiconductor Mission" />
-  <img src="https://img.shields.io/badge/CERTIFIED-VLSI_Design_Flow%3A_RTL_to_GDS-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="VLSI Design Flow: RTL to GDS" />
-  <img src="https://img.shields.io/badge/CERTIFIED-Analog_Circuit_Design-238636?style=for-the-badge&labelColor=0D1117" alt="Analog Circuit Design" />
+  <a href="https://learn.nvidia.com/certificates?id=k1jQ-IQBRjeo6XBm7DwIPg"><img src="https://img.shields.io/badge/NVIDIA-AI_on_Jetson_Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA AI on Jetson Nano" /></a>
+  <img src="https://img.shields.io/badge/IEEE_IIITM-Track_Winner-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE IIITM Track Winner" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/CERTIFIED-Digital_System_Design-0969DA?style=for-the-badge&labelColor=0D1117" alt="Digital System Design" />
-  <img src="https://img.shields.io/badge/CERTIFIED-Digital_Circuit_Design-388BFD?style=for-the-badge&labelColor=0D1117" alt="Digital Circuit Design" />
+  <img src="https://img.shields.io/badge/NPTEL-VLSI_Design_Flow%3A_RTL_to_GDS-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="NPTEL VLSI Design Flow: RTL to GDS" />
+  <img src="https://img.shields.io/badge/IIIT--Delhi-5_VLSI_%26_SoC_Credentials-238636?style=for-the-badge&labelColor=0D1117" alt="IIIT-Delhi VLSI & SoC Credentials" />
 </p>
+
+| Credential | Issuer | Issued | ID / Verification |
+| :--- | :--- | :--- | :--- |
+| **Intel Semiconductor Mission** *(Intro to Semiconductors)* | Intel | Nov 2026 | — |
+| **VLSI Design Flow: RTL to GDS** | NPTEL | Nov 2026 | `NPTEL26EE147S660802206` |
+| **ASIC Design and Verification** | IIIT-Delhi | Jul 2026 | `2026/50/01/02/6` |
+| **Digital System Design** *(Verilog, HLS)* | IIIT-Delhi | Jul 2026 | `2026/54/01/02/4` |
+| **Digital Circuit Design** *(Cadence Virtuoso)* | IIIT-Delhi | Jul 2026 | `2026/52/01/02/102` |
+| **Analog Circuit Design** *(LTSpice)* | IIIT-Delhi | Jul 2026 | `2026/51/01/02/97` |
+| **Computer Architecture & SoC** *(gem5, RISC-V)* | IIIT-Delhi | Aug 2025 | `2026/53/01/02/110` |
+| **Getting Started with AI on Jetson Nano** | NVIDIA | Jun 2026 | [Verify ↗](https://learn.nvidia.com/certificates?id=k1jQ-IQBRjeo6XBm7DwIPg) |
+| **Track Winner — Smart Wearables for Safety** | IEEE Student Branch, IIITM | Apr 2026 | — |
+| **Summer Intern** *(Remote Sensing, PCB Design)* | Bharat Space Education Research Centre (India Space Lab) | Aug 2025 | — |
+| **Organising Committee** | UDYAM (E-Cell IIITN) | Jan 2025 | — |
+| **Python Programming** | Coding Blocks | Nov 2020 | — |
 
 ---
 
