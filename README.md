@@ -1,20 +1,50 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Aditya Gupta — Digital VLSI, Embedded Systems, IoT & Instrumentation" src="./assets/header-dark.svg" width="100%" />
-  </picture>
+  <img src="./assets/banner.png" alt="Aditya Gupta — Hardware & Embedded Systems" width="100%" />
 </p>
 
 <p align="center">
-  <strong>Noida, India</strong> &nbsp;·&nbsp; Working across <strong>Digital VLSI</strong>, <strong>Embedded Firmware</strong>, <strong>Lab Instrumentation</strong>, and <strong>IoT / Edge Systems</strong>.
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/"><img src="https://img.shields.io/badge/LinkedIn-Aditya_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gupta.aditya.iiitn@gmail.com"><img src="https://img.shields.io/badge/Email-gupta.aditya.iiitn%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://github.com/og-adi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
+  <img src="https://img.shields.io/badge/Noida%2C_India-238636?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Noida, India" />
+</p>
+
+<br />
+
+### GitHub Analytics & Leaderboards
+
+<p align="center">
+  <a href="https://github.com/og-adi">
+    <img src="https://github-stats-extended.vercel.app/api?username=og-adi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="Aditya's GitHub Stats" height="165" />
+  </a>
+  <a href="https://github.com/og-adi">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=og-adi&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" height="165" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/og-adi">
+    <img src="https://streak-stats.demolab.com?user=og-adi&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Contribution Streak" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/og-adi">
+    <img src="https://github-profile-trophy.nixrajput.com/?username=og-adi&theme=tokyonight&no-bg=true&no-frame=false&margin-w=8&margin-h=8&column=6" alt="GitHub Profile Trophies" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/og-adi">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=og-adi&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3fb950&area=true&area_color=58a6ff&hide_border=true&radius=8&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="96%" />
+  </a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img alt="Profile Snapshot" src="./assets/metrics-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" width="96%" />
   </picture>
 </p>
 
@@ -66,12 +96,3 @@
 ### Additional Work
 
 - **[PID-controller](https://github.com/og-adi/PID-controller)** — Python PID algorithm for line-following robots.
-
----
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/"><img src="https://img.shields.io/badge/LinkedIn-Aditya_Gupta-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:gupta.aditya.iiitn@gmail.com"><img src="https://img.shields.io/badge/Email-gupta.aditya.iiitn%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/og-adi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="All Repositories" /></a>
-  <img src="https://img.shields.io/badge/Location-Noida%2C_India-2EA44F?style=flat-square" alt="Location: Noida, India" />
-</p>
