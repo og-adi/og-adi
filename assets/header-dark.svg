@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Aditya Gupta - Digital VLSI, Embedded Systems, Photonics Instrumentation">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="65%" stop-color="#0F1722"/>
+      <stop offset="100%" stop-color="#111D2E"/>
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="55%" stop-color="#3FB950"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#30363D" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="198.5" rx="12" fill="url(#bg-dark)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="197" rx="11" fill="url(#grid-dark)"/>
+  <rect x="44" y="196" width="380" height="2.5" rx="1.25" fill="url(#accent-line-dark)"/>
+
+  <!-- Subtle silicon floorplan / trace motif -->
+  <g transform="translate(650, 26)" opacity="0.9">
+    <!-- Bus traces left -->
+    <g fill="none" stroke="#58A6FF" stroke-width="1.2" stroke-opacity="0.28">
+      <path d="M -52 38 L -8 38 L 4 50 L 34 50"/>
+      <path d="M -38 56 L -2 56 L 8 66 L 34 66"/>
+      <path d="M -64 82 L 34 82"/>
+      <path d="M -42 104 L 4 104 L 12 96 L 34 96"/>
+      <path d="M -28 122 L 10 122 L 20 112 L 34 112"/>
+    </g>
+    <!-- Bus traces right -->
+    <g fill="none" stroke="#3FB950" stroke-width="1.2" stroke-opacity="0.26">
+      <path d="M 162 50 L 194 50 L 206 38 L 236 38"/>
+      <path d="M 162 66 L 188 66 L 198 76 L 236 76"/>
+      <path d="M 162 82 L 236 82"/>
+      <path d="M 162 98 L 192 98 L 204 110 L 236 110"/>
+      <path d="M 162 114 L 184 114 L 194 124 L 236 124"/>
+    </g>
+    <!-- Trace vias -->
+    <g fill="#58A6FF" fill-opacity="0.45">
+      <circle cx="-52" cy="38" r="2.2"/>
+      <circle cx="-38" cy="56" r="2.2"/>
+      <circle cx="-64" cy="82" r="2.2"/>
+      <circle cx="-42" cy="104" r="2.2"/>
+      <circle cx="-28" cy="122" r="2.2"/>
+    </g>
+    <!-- Package pins -->
+    <g stroke="#58A6FF" stroke-width="2" stroke-opacity="0.4">
+      <line x1="56" y1="12" x2="56" y2="20"/>
+      <line x1="72" y1="12" x2="72" y2="20"/>
+      <line x1="88" y1="12" x2="88" y2="20"/>
+      <line x1="104" y1="12" x2="104" y2="20"/>
+      <line x1="120" y1="12" x2="120" y2="20"/>
+      <line x1="136" y1="12" x2="136" y2="20"/>
+
+      <line x1="56" y1="140" x2="56" y2="148"/>
+      <line x1="72" y1="140" x2="72" y2="148"/>
+      <line x1="88" y1="140" x2="88" y2="148"/>
+      <line x1="104" y1="140" x2="104" y2="148"/>
+      <line x1="120" y1="140" x2="120" y2="148"/>
+      <line x1="136" y1="140" x2="136" y2="148"/>
+
+      <line x1="28" y1="50" x2="36" y2="50"/>
+      <line x1="28" y1="66" x2="36" y2="66"/>
+      <line x1="28" y1="82" x2="36" y2="82"/>
+      <line x1="28" y1="98" x2="36" y2="98"/>
+      <line x1="28" y1="114" x2="36" y2="114"/>
+
+      <line x1="156" y1="50" x2="164" y2="50"/>
+      <line x1="156" y1="66" x2="164" y2="66"/>
+      <line x1="156" y1="82" x2="164" y2="82"/>
+      <line x1="156" y1="98" x2="164" y2="98"/>
+      <line x1="156" y1="114" x2="164" y2="114"/>
+    </g>
+    <!-- Die body -->
+    <rect x="36" y="20" width="120" height="120" rx="8" fill="#161B22" stroke="#58A6FF" stroke-width="1.4" stroke-opacity="0.55"/>
+    <!-- Inner macro blocks -->
+    <rect x="46" y="30" width="54" height="44" rx="3" fill="#58A6FF" fill-opacity="0.12" stroke="#58A6FF" stroke-width="0.9" stroke-opacity="0.45"/>
+    <rect x="106" y="30" width="40" height="44" rx="3" fill="#3FB950" fill-opacity="0.11" stroke="#3FB950" stroke-width="0.9" stroke-opacity="0.45"/>
+    <rect x="46" y="80" width="42" height="50" rx="3" fill="#3FB950" fill-opacity="0.09" stroke="#3FB950" stroke-width="0.9" stroke-opacity="0.38"/>
+    <rect x="94" y="80" width="52" height="24" rx="3" fill="#58A6FF" fill-opacity="0.09" stroke="#58A6FF" stroke-width="0.9" stroke-opacity="0.38"/>
+    <rect x="94" y="110" width="52" height="20" rx="3" fill="#8B949E" fill-opacity="0.1" stroke="#8B949E" stroke-width="0.8" stroke-opacity="0.35"/>
+    <!-- Tiny labels inside macros -->
+    <text x="73" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#79C0FF" fill-opacity="0.8">RTL CORE</text>
+    <text x="126" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#56D364" fill-opacity="0.8">MEM</text>
+    <text x="67" y="108" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#56D364" fill-opacity="0.75">DAC</text>
+    <text x="120" y="95" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#79C0FF" fill-opacity="0.75">FSM</text>
+    <text x="120" y="123" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" fill="#8B949E" fill-opacity="0.85">SKY130</text>
+    <!-- Pin-1 dot -->
+    <circle cx="44" cy="28" r="2" fill="#58A6FF" fill-opacity="0.75"/>
+  </g>
+
+  <!-- Subtle chirp waveform along lower right -->
+  <path d="M 596 176 Q 620 162, 644 176 T 692 176 Q 704 163, 716 176 T 740 176 Q 748 164, 756 176 T 772 176 Q 778 165, 784 176 T 796 176 Q 800 166, 804 176 T 812 176 L 860 176" fill="none" stroke="#3FB950" stroke-width="1.3" stroke-opacity="0.32" stroke-linecap="round"/>
+
+  <!-- Left Typography -->
+  <g transform="translate(44, 0)">
+    <circle cx="5" cy="46" r="3.5" fill="#3FB950"/>
+    <text x="16" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#8B949E">@OG-ADI  ·  HARDWARE &amp; EMBEDDED ENGINEERING</text>
+
+    <text x="0" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6" fill="#F0F6FC">Aditya Gupta</text>
+
+    <text x="0" y="135" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#58A6FF">Digital VLSI  ·  Embedded Firmware  ·  Lab Instrumentation</text>
+
+    <text x="0" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8B949E">SystemVerilog / Sky130HD  ·  STM32F4 / ESP32  ·  Python DAQ &amp; Edge Vision</text>
+  </g>
+</svg>
