@@ -14,29 +14,26 @@
 ### GitHub Analytics & Leaderboards
 
 <p align="center">
-  <a href="https://github.com/og-adi">
-    <img src="https://github-stats-extended.vercel.app/api?username=og-adi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="Aditya's GitHub Stats" height="165" />
-  </a>
-  <a href="https://github.com/og-adi">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=og-adi&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" height="165" />
-  </a>
+  <img src="./assets/trophies.svg" alt="GitHub Achievements Leaderboard" width="96%" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details and Activity Graph" width="96%" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="47.5%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Languages" width="47.5%" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per Language" width="47.5%" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time (IST)" width="47.5%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/og-adi">
     <img src="https://streak-stats.demolab.com?user=og-adi&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Contribution Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/og-adi">
-    <img src="https://github-profile-trophy.nixrajput.com/?username=og-adi&theme=tokyonight&no-bg=true&no-frame=false&margin-w=8&margin-h=8&column=6" alt="GitHub Profile Trophies" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/og-adi">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=og-adi&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3fb950&area=true&area_color=58a6ff&hide_border=true&radius=8&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="96%" />
   </a>
 </p>
 
