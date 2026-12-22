@@ -6,7 +6,9 @@
   </picture>
 </p>
 
-I build hardware-adjacent systems from **RTL and synthesis** through **embedded firmware** and **measurement automation** — with reproducible verification, real lab captures, and transparent engineering trade-offs documented in every repository.
+<p align="center">
+  <strong>Noida, India</strong> &nbsp;·&nbsp; Building hardware-adjacent systems from <strong>RTL &amp; synthesis</strong> to <strong>embedded firmware</strong> and <strong>lab instrumentation</strong>.
+</p>
 
 <p align="center">
   <picture>
@@ -18,15 +20,15 @@ I build hardware-adjacent systems from **RTL and synthesis** through **embedded 
 
 ---
 
-### Selected Engineering Projects
+### Selected Projects
 
-| Project | Domain | Stack | Verified Impact & Highlights |
+| Project | Domain | Stack | Summary |
 | :--- | :--- | :--- | :--- |
-| **[kmeans_hardware_accelerator](https://github.com/og-adi/kmeans_hardware_accelerator)** | Digital VLSI / ASIC | SystemVerilog · Yosys · OpenROAD · OpenSTA · Sky130HD · Python | Parameterized Lloyd's K-Means core (`K=16`, `DIM=32`, Q8.8 fixed-point, `MAX_POINTS=4096`). **1.0000** fixed-vs-float agreement; **`0 / 512`** centroid & label mismatches in ModelSim/Questa and Icarus Verilog (`16/16` cluster coverage). Synthesized to **293,969 cells (~2.25 mm²)** on Sky130HD; placement-stage timing closed at **10.5 ns (~95.2 MHz)** with **+0.49 ns setup / +0.20 ns hold** and `0.00 ns` TNS (CTS/route pending). |
-| **[moku-photonics-lab](https://github.com/og-adi/moku-photonics-lab)** | Lab Instrumentation / DAQ | Python · Moku:Go · Tkinter · Matplotlib · pytest | Serial **1f (8 kHz) / 2f (16 kHz)** Lock-In harmonic acquisition suite for Liquid Instruments Moku:Go. Includes auto peak-based trigger calibration, 1024-sample frame validation, rolling averages, per-stage timing telemetry, offline `pytest` suite, and sweep benchmarks reaching **0.5994 cyc/s** (`1.67 s/cycle` @ 100 Hz ramp, 800 Hz LPF). |
-| **[matsya](https://github.com/og-adi/matsya)** | Embedded Firmware | C · STM32F446RE · HAL · DMA · ADC/DAC · I²C | Adaptive sonar-style pulse generator driving a **12-bit DAC via circular DMA at 1 MHz** (LFM chirp, geometric sweep, Barker-7 phase-coded pulse), dual-channel ADC response mapping, and a dependency-free **SSD1306 OLED** driver. Hardware-agnostic `waveform_gen.c` verified with host-side GCC tests alongside oscilloscope and spectrum-analyzer captures. |
-| **[cogniband](https://github.com/og-adi/cogniband)** | Edge Systems / IoT | Python · Flask-SocketIO · OpenCV · dlib · SQLite · Telegram API | Assistive wearable & monitoring platform for Alzheimer's care running on Raspberry Pi. Integrates live video streaming, face recognition, GPS geofencing with SOS alerts, bilingual English/Hindi TTS feedback, a Leaflet.js web dashboard, and remote caregiver control via Telegram bot. |
-| **[asic_design_flow](https://github.com/og-adi/asic_design_flow)** | ASIC / Synthesis Labs | Verilog · Tcl · Yosys · Covered | Structured RTL design-flow exercises covering simulation scripting, code coverage analysis, and open-source synthesis workflows. |
+| **[kmeans_hardware_accelerator](https://github.com/og-adi/kmeans_hardware_accelerator)** | Digital VLSI | SystemVerilog · Yosys · OpenROAD · Sky130HD | Parameterized K-Means core (`K=16, DIM=32`). `0/512` RTL mismatches; placement closed at **95.2 MHz** (`+0.49 ns` setup / `+0.20 ns` hold; CTS/route pending). |
+| **[moku-photonics-lab](https://github.com/og-adi/moku-photonics-lab)** | Instrumentation | Python · Moku:Go · Matplotlib · pytest | Serial **1f/2f** Lock-In acquisition GUI with auto-triggering, timing telemetry, and **0.60 cyc/s** peak throughput. |
+| **[matsya](https://github.com/og-adi/matsya)** | Embedded | C · STM32F446RE · DMA · I²C | Adaptive sonar pulse generator (**1 MHz** 12-bit DAC DMA) with custom SSD1306 OLED driver and host-side tests. |
+| **[cogniband](https://github.com/og-adi/cogniband)** | Edge / IoT | Python · Flask-SocketIO · OpenCV · SQLite | Raspberry Pi Alzheimer's wearable with face recognition, GPS geofencing, web dashboard, and Telegram SOS alerts. |
+| **[asic_design_flow](https://github.com/og-adi/asic_design_flow)** | ASIC Labs | Verilog · Tcl · Yosys | RTL simulation, coverage analysis, and open-source synthesis lab exercises. |
 
 ---
 
@@ -43,12 +45,13 @@ I build hardware-adjacent systems from **RTL and synthesis** through **embedded 
 
 ### Recognition & Additional Work
 
-- **Autonomous Micromouse ([fork / team repo](https://github.com/og-adi/Micromouse))** — Winner at **IIT BHU Technex'25** and **IIIT Nagpur TantraFiesta'25** (`ESP32`, `VL53L0X` ToF array via `TCA9548A`, FloodFill navigation, dual PID wall-following & trapezoidal velocity profiling).
-- **Control Basics ([PID-controller](https://github.com/og-adi/PID-controller))** — Lightweight Python PID algorithm implementation for line-following robots.
+- **[Micromouse](https://github.com/og-adi/Micromouse)** *(team/fork)* — Winner, **IIT BHU Technex'25** & **IIIT Nagpur TantraFiesta'25** (ESP32, VL53L0X ToF, FloodFill, dual PID).
+- **[PID-controller](https://github.com/og-adi/PID-controller)** — Python PID algorithm for line-following robots.
 
 ---
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/"><img src="https://img.shields.io/badge/LinkedIn-Aditya_Gupta-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/og-adi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="All Repositories" /></a>
-  <img src="https://img.shields.io/badge/Focus-VLSI_%7C_Embedded_%7C_Instrumentation-0969DA?style=flat-square" alt="Focus Areas" />
+  <img src="https://img.shields.io/badge/Location-Noida%2C_India-2EA44F?style=flat-square" alt="Location: Noida, India" />
 </p>
