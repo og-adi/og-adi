@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Noida, India</strong> &nbsp;·&nbsp; Building hardware-adjacent systems from <strong>RTL &amp; synthesis</strong> to <strong>embedded firmware</strong> and <strong>lab instrumentation</strong>.
+  <strong>B.Tech ECE-IoT · IIIT Nagpur ('28)</strong> &nbsp;·&nbsp; <strong>Research Intern @ IIT Gandhinagar</strong> &nbsp;·&nbsp; Noida, India
 </p>
 
 <p align="center">
@@ -32,12 +32,32 @@
 
 ---
 
+### Experience & Leadership
+
+| Role | Organization | Period |
+| :--- | :--- | :--- |
+| **Research Intern** | Indian Institute of Technology Gandhinagar (IITGN) | Dec 2026 – Present |
+| **VLSI Trainee** | Indraprastha Institute of Information Technology, Delhi (IIIT-Delhi) | Jun 2026 – Jul 2026 |
+| **Summer Intern** | Oil and Natural Gas Corporation Limited (ONGC) | May 2026 – Jun 2026 |
+| **Club Head** *(prev. Member)* | IoTics Club, IIIT Nagpur | Jan 2025 – Aug 2026 |
+| **Summer Intern** | India Space Lab | Jun 2025 – Aug 2025 |
+| **IoT Developer** | CRISPR, IIIT Nagpur | Oct 2024 – Aug 2025 |
+
+---
+
+### Education & Certifications
+
+- **Indian Institute of Information Technology, Nagpur (IIIT Nagpur)** — B.Tech in ECE-IoT *(2024 – 2028)*
+- **Certifications:** `VLSI Design Flow: RTL to GDS` · `Analog Circuit Design` · `Digital System Design` · `Digital Circuit Design` · `Intel Semiconductor Mission`
+
+---
+
 ### Technical Skills
 
 | Area | Tools, Languages & Platforms |
 | :--- | :--- |
-| **Digital VLSI & RTL** | `SystemVerilog` · `Verilog` · `Yosys` · `OpenROAD` · `OpenSTA` · `ModelSim / Questa` · `Icarus Verilog` · `GTKWave` · `Sky130HD` · `Tcl` |
-| **Embedded & Hardware** | `C` · `C++` · `STM32F446RE (HAL / CubeIDE)` · `ESP32` · `Raspberry Pi` · `DMA` · `ADC / DAC` · `I²C` · `UART` · `Basys3 (Artix-7)` |
+| **Digital VLSI & Architecture** | `SystemVerilog` · `Verilog` · `Yosys` · `OpenROAD` · `OpenSTA` · `ModelSim / Questa` · `Icarus Verilog` · `Sky130HD` · `CPU Design` · `ISA` · `Tcl` |
+| **Embedded & Hardware** | `C` · `C++` · `STM32F446RE (HAL)` · `ESP32` · `Raspberry Pi` · `FPGA & SoC (Basys3)` · `DMA` · `ADC / DAC` · `I²C` · `UART` · `ROS 2` |
 | **Instrumentation & Verification** | `Python` · `Liquid Instruments Moku:Go` · `pytest` · `Matplotlib` · `Tkinter` · Fixed-Point Golden Models · Oscilloscope & Spectrum Validation |
 | **Edge, Web & Systems** | `OpenCV` · `face-recognition (dlib)` · `Flask` · `Flask-SocketIO` · `SQLite` · `Leaflet.js` · `Telegram Bot API` · `Git` · `Linux / WSL` |
 
@@ -52,6 +72,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-gupta-754832255/"><img src="https://img.shields.io/badge/LinkedIn-Aditya_Gupta-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gupta.aditya.iiitn@gmail.com"><img src="https://img.shields.io/badge/Email-gupta.aditya.iiitn%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/og-adi?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="All Repositories" /></a>
   <img src="https://img.shields.io/badge/Location-Noida%2C_India-2EA44F?style=flat-square" alt="Location: Noida, India" />
 </p>
