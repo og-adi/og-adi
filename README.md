@@ -2,19 +2,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Aditya Gupta — Digital VLSI, Embedded Firmware, Lab Instrumentation" src="./assets/header-dark.svg" width="100%" />
+    <img alt="Aditya Gupta — Digital VLSI, Embedded Systems, IoT & Instrumentation" src="./assets/header-dark.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <strong>B.Tech ECE-IoT · IIIT Nagpur ('28)</strong> &nbsp;·&nbsp; <strong>Research Intern @ IIT Gandhinagar</strong> &nbsp;·&nbsp; Noida, India
+  <strong>Noida, India</strong> &nbsp;·&nbsp; Working across <strong>Digital VLSI</strong>, <strong>Embedded Firmware</strong>, <strong>Lab Instrumentation</strong>, and <strong>IoT / Edge Systems</strong>.
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img alt="Verified Engineering Highlights" src="./assets/metrics-dark.svg" width="100%" />
+    <img alt="Profile Snapshot" src="./assets/metrics-dark.svg" width="100%" />
   </picture>
 </p>
 
