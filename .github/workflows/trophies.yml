@@ -11,6 +11,10 @@ on:
       - "scripts/generate_trophies.py"
       - ".github/workflows/trophies.yml"
 
+concurrency:
+  group: trophies-update
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -36,4 +40,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/trophies.svg
-          git diff --cached --quiet || (git commit -m "chore: update achievements trophy strip" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update achievements trophy strip"
+            git pull --rebase --autostash origin main
+            git push
+          fi
