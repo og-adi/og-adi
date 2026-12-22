@@ -63,9 +63,8 @@
 
 ---
 
-### Recognition & Additional Work
+### Additional Work
 
-- **[Micromouse](https://github.com/og-adi/Micromouse)** *(team/fork)* — Winner, **IIT BHU Technex'25** & **IIIT Nagpur TantraFiesta'25** (ESP32, VL53L0X ToF, FloodFill, dual PID).
 - **[PID-controller](https://github.com/og-adi/PID-controller)** — Python PID algorithm for line-following robots.
 
 ---
