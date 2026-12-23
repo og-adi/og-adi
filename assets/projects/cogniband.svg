@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 162" width="430" height="162" role="img" aria-label="cogniband">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#151C26"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="92%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#BD561D" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#BD561D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="428.5" height="160.5" rx="12" fill="url(#bg)" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="428.5" height="160.5" rx="12" fill="url(#glow)"/>
+  <rect x="20" y="0.75" width="76" height="2.6" rx="1.3" fill="#F0883E"/>
+
+  <g transform="translate(362,102)" fill="none" stroke="#F0883E" stroke-opacity="0.19" stroke-width="1.3"><circle cx="24" cy="20" r="5" fill="#F0883E" fill-opacity="0.18"/><circle cx="24" cy="20" r="14"/><circle cx="24" cy="20" r="24" stroke-dasharray="4 4"/></g>
+
+  <!-- Domain pill -->
+  <rect x="20" y="18" width="114" height="20" rx="5" fill="#161B22" stroke="#F0883E" stroke-opacity="0.45" stroke-width="0.9"/>
+  <circle cx="31" cy="28" r="2.8" fill="#F0883E">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="39" y="31.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="600" letter-spacing="0.7" fill="#F0883E">EDGE / IOT</text>
+
+  <!-- Key metric badge top-right -->
+  <rect x="318" y="18" width="92" height="20" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+  <text x="364" y="31.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="600" fill="#E6EDF3">CV + GPS</text>
+
+  <!-- Repo title -->
+  <text x="20" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F0F6FC">cogniband</text>
+
+  <!-- Short summary -->
+  <text x="20" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Raspberry Pi wearable &amp; monitoring platform</text>
+  <text x="20" y="105" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">for Alzheimer''s care with real-time SOS alerts.</text>
+
+  <!-- Subtle divider -->
+  <line x1="20" y1="120" x2="410" y2="120" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Language + stack -->
+  <circle cx="26" cy="140" r="4" fill="#E34C26"/>
+  <text x="36" y="143.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#C9D1D9">Python / Web</text>
+  <text x="122" y="143.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" fill="#8B949E">OpenCV · Flask-SocketIO · dlib · Telegram</text>
+
+  <!-- Explore arrow button -->
+  <rect x="336" y="129" width="74" height="22" rx="6" fill="#F0883E" fill-opacity="0.14" stroke="#F0883E" stroke-opacity="0.5" stroke-width="0.9"/>
+  <text x="373" y="143.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#F0883E">Open ↗</text>
+</svg>
