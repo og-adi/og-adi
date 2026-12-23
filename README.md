@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Aditya Gupta — Hardware & Embedded Systems" width="100%" />
+  <img src="./assets/banner-animated.svg" alt="Aditya Gupta — Hardware & Embedded Systems" width="100%" />
 </p>
 
 <p align="center">
@@ -46,14 +46,14 @@
 ### Achievements & Contributions
 
 <p align="center">
-  <img src="./assets/trophies.svg" alt="GitHub Achievements Leaderboard" width="96%" />
+  <img src="./assets/trophies.svg" alt="GitHub Achievements Leaderboard" width="76%" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" width="96%" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" width="84%" />
   </picture>
 </p>
 
@@ -61,133 +61,56 @@
 
 ### Selected Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/og-adi/kmeans_hardware_accelerator"><b>kmeans_hardware_accelerator</b></a> &nbsp;<sup><code>DIGITAL VLSI</code></sup>
-      <br />
-      <sub>
-        <img src="https://img.shields.io/github/stars/og-adi/kmeans_hardware_accelerator?style=flat-square&labelColor=0D1117&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/og-adi/kmeans_hardware_accelerator?style=flat-square&labelColor=0D1117&color=1F6FEB" alt="Language" />
-      </sub>
-      <p>Parameterized Lloyd's K-Means hardware core (<code>K=16, DIM=32</code>) with Sky130HD ASIC flow and Basys3 wrapper.</p>
-      <details>
-        <summary>Key highlights</summary>
-        <ul>
-          <li><code>0/512</code> centroid &amp; label mismatches (ModelSim &amp; Icarus)</li>
-          <li>Placement closed at <b>95.2 MHz</b> (<code>+0.49 ns</code> setup / <code>+0.20 ns</code> hold; CTS/route pending)</li>
-          <li>SystemVerilog · Yosys · OpenROAD · OpenSTA · Python</li>
-        </ul>
-      </details>
-      <a href="https://github.com/og-adi/kmeans_hardware_accelerator"><b>Explore Repo →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/og-adi/moku-photonics-lab"><b>moku-photonics-lab</b></a> &nbsp;<sup><code>INSTRUMENTATION</code></sup>
-      <br />
-      <sub>
-        <img src="https://img.shields.io/github/stars/og-adi/moku-photonics-lab?style=flat-square&labelColor=0D1117&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/og-adi/moku-photonics-lab?style=flat-square&labelColor=0D1117&color=3776AB" alt="Language" />
-      </sub>
-      <p>Serial <b>1f/2f</b> Lock-In harmonic acquisition GUI, live plotting, and timing telemetry for Moku:Go.</p>
-      <details>
-        <summary>Key highlights</summary>
-        <ul>
-          <li>Auto peak-based trigger calibration &amp; frame validation</li>
-          <li><b>0.60 cyc/s</b> measured peak throughput (100 Hz ramp, 800 Hz LPF)</li>
-          <li>Python · Moku:Go · Matplotlib · Tkinter · pytest</li>
-        </ul>
-      </details>
-      <a href="https://github.com/og-adi/moku-photonics-lab"><b>Explore Repo →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/og-adi/matsya"><b>matsya</b></a> &nbsp;<sup><code>EMBEDDED</code></sup>
-      <br />
-      <sub>
-        <img src="https://img.shields.io/github/stars/og-adi/matsya?style=flat-square&labelColor=0D1117&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/og-adi/matsya?style=flat-square&labelColor=0D1117&color=555555" alt="Language" />
-      </sub>
-      <p>Adaptive sonar-style pulse generator firmware for STM32F446RE with OLED status display.</p>
-      <details>
-        <summary>Key highlights</summary>
-        <ul>
-          <li><b>1 MHz</b> 12-bit DAC DMA (LFM chirp, geometric sweep, Barker-7)</li>
-          <li>Dependency-free SSD1306 I²C driver &amp; host-side GCC tests</li>
-          <li>C · STM32 HAL · DMA · ADC/DAC · I²C</li>
-        </ul>
-      </details>
-      <a href="https://github.com/og-adi/matsya"><b>Explore Repo →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/og-adi/cogniband"><b>cogniband</b></a> &nbsp;<sup><code>EDGE / IOT</code></sup>
-      <br />
-      <sub>
-        <img src="https://img.shields.io/github/stars/og-adi/cogniband?style=flat-square&labelColor=0D1117&color=238636" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/og-adi/cogniband?style=flat-square&labelColor=0D1117&color=E34C26" alt="Language" />
-      </sub>
-      <p>Raspberry Pi smart wearable &amp; monitoring platform designed for Alzheimer's care.</p>
-      <details>
-        <summary>Key highlights</summary>
-        <ul>
-          <li>Live stream, face recognition &amp; GPS geofencing with SOS alerts</li>
-          <li>Leaflet.js web dashboard, Telegram bot &amp; English/Hindi TTS</li>
-          <li>Python · Flask-SocketIO · OpenCV · dlib · SQLite</li>
-        </ul>
-      </details>
-      <a href="https://github.com/og-adi/cogniband"><b>Explore Repo →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/og-adi/asic_design_flow"><b>asic_design_flow</b></a> &nbsp;<sup><code>ASIC LABS</code></sup>
-      <br />
-      <sub>
-        <img src="https://img.shields.io/github/languages/top/og-adi/asic_design_flow?style=flat-square&labelColor=0D1117&color=1F6FEB" alt="Language" />
-      </sub>
-      <p>Verilog &amp; Tcl labs covering RTL simulation, coverage analysis, and Yosys synthesis.</p>
-      <a href="https://github.com/og-adi/asic_design_flow"><b>Explore Repo →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/og-adi/PID-controller"><b>PID-controller</b></a> &nbsp;<sup><code>CONTROL</code></sup>
-      <br />
-      <sub>
-        <img src="https://img.shields.io/github/languages/top/og-adi/PID-controller?style=flat-square&labelColor=0D1117&color=3776AB" alt="Language" />
-      </sub>
-      <p>Lightweight Python PID control implementation for line-following robots.</p>
-      <a href="https://github.com/og-adi/PID-controller"><b>Explore Repo →</b></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/og-adi/kmeans_hardware_accelerator"><img src="./assets/projects/kmeans.svg" alt="kmeans_hardware_accelerator" width="48.5%" /></a>
+  <a href="https://github.com/og-adi/moku-photonics-lab"><img src="./assets/projects/moku.svg" alt="moku-photonics-lab" width="48.5%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/og-adi/matsya"><img src="./assets/projects/matsya.svg" alt="matsya" width="48.5%" /></a>
+  <a href="https://github.com/og-adi/cogniband"><img src="./assets/projects/cogniband.svg" alt="cogniband" width="48.5%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/og-adi/asic_design_flow"><img src="./assets/projects/asic.svg" alt="asic_design_flow" width="48.5%" /></a>
+  <a href="https://github.com/og-adi/PID-controller"><img src="./assets/projects/pid.svg" alt="PID-controller" width="48.5%" /></a>
+</p>
+
+<details>
+  <summary><b>▸ Inspect verified engineering highlights</b></summary>
+  <br />
+
+  - **[kmeans_hardware_accelerator](https://github.com/og-adi/kmeans_hardware_accelerator):** `0/512` centroid & label mismatches (ModelSim/Questa & Icarus Verilog); Sky130HD placement timing closed at **95.2 MHz** (`+0.49 ns` setup / `+0.20 ns` hold; CTS/route pending).
+  - **[moku-photonics-lab](https://github.com/og-adi/moku-photonics-lab):** Serial 1f (8 kHz) / 2f (16 kHz) Lock-In acquisition, auto peak-based trigger calibration, `pytest` offline tests, **0.60 cyc/s** peak throughput (100 Hz ramp, 800 Hz LPF).
+  - **[matsya](https://github.com/og-adi/matsya):** **1 MHz** circular-DMA 12-bit DAC (LFM chirp, geometric sweep, Barker-7), custom SSD1306 I²C driver, host-side GCC unit tests, oscilloscope & spectrum captures.
+  - **[cogniband](https://github.com/og-adi/cogniband):** Live video stream, OpenCV/dlib face recognition, GPS geofencing & SOS alerts, Leaflet.js dashboard, Telegram bot, English/Hindi TTS.
+
+</details>
 
 ---
 
 ### Certifications & Honors
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Intel-Semiconductor_Mission-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel Semiconductor Mission" />
-  <a href="https://learn.nvidia.com/certificates?id=k1jQ-IQBRjeo6XBm7DwIPg"><img src="https://img.shields.io/badge/NVIDIA-AI_on_Jetson_Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA AI on Jetson Nano" /></a>
-  <img src="https://img.shields.io/badge/IEEE_IIITM-Track_Winner-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE IIITM Track Winner" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/NPTEL-VLSI_Design_Flow%3A_RTL_to_GDS-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="NPTEL VLSI Design Flow: RTL to GDS" />
-  <img src="https://img.shields.io/badge/IIIT--Delhi-5_VLSI_%26_SoC_Credentials-238636?style=for-the-badge&labelColor=0D1117" alt="IIIT-Delhi VLSI & SoC Credentials" />
-</p>
+<sub><i>Click any card to open the certificate directly.</i></sub>
 
-| Credential | Issuer | Issued | ID / Verification |
-| :--- | :--- | :--- | :--- |
-| **Intel Semiconductor Mission** *(Intro to Semiconductors)* | Intel | Nov 2026 | — |
-| **VLSI Design Flow: RTL to GDS** | NPTEL | Nov 2026 | `NPTEL26EE147S660802206` |
-| **ASIC Design and Verification** | IIIT-Delhi | Jul 2026 | `2026/50/01/02/6` |
-| **Digital System Design** *(Verilog, HLS)* | IIIT-Delhi | Jul 2026 | `2026/54/01/02/4` |
-| **Digital Circuit Design** *(Cadence Virtuoso)* | IIIT-Delhi | Jul 2026 | `2026/52/01/02/102` |
-| **Analog Circuit Design** *(LTSpice)* | IIIT-Delhi | Jul 2026 | `2026/51/01/02/97` |
-| **Computer Architecture & SoC** *(gem5, RISC-V)* | IIIT-Delhi | Aug 2025 | `2026/53/01/02/110` |
-| **Getting Started with AI on Jetson Nano** | NVIDIA | Jun 2026 | [Verify ↗](https://learn.nvidia.com/certificates?id=k1jQ-IQBRjeo6XBm7DwIPg) |
-| **Track Winner — Smart Wearables for Safety** | IEEE Student Branch, IIITM | Apr 2026 | — |
-| **Summer Intern** *(Remote Sensing, PCB Design)* | Bharat Space Education Research Centre (India Space Lab) | Aug 2025 | — |
-| **Organising Committee** | UDYAM (E-Cell IIITN) | Jan 2025 | — |
-| **Python Programming** | Coding Blocks | Nov 2020 | — |
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/650912461/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/intel.svg" alt="Intel Semiconductor Mission" width="32%" /></a>
+  <a href="https://learn.nvidia.com/certificates?id=k1jQ-IQBRjeo6XBm7DwIPg"><img src="./assets/certs/nvidia.svg" alt="NVIDIA AI on Jetson Nano" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/1313296111/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/nptel.svg" alt="NPTEL VLSI Design Flow: RTL to GDS" width="32%" /></a>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/196015099/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/ieee.svg" alt="IEEE IIITM Track Winner" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/609962119/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/iiitd_asic.svg" alt="IIIT-Delhi ASIC Design and Verification" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/612319962/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/iiitd_dsd.svg" alt="IIIT-Delhi Digital System Design" width="32%" /></a>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/610986303/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/iiitd_dcd.svg" alt="IIIT-Delhi Digital Circuit Design" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/610395792/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/iiitd_acd.svg" alt="IIIT-Delhi Analog Circuit Design" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/1144863325/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/iiitd_arch.svg" alt="IIIT-Delhi Computer Architecture and SoC" width="32%" /></a>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/overlay/Certifications/2081435316/treasury/?profileId=ACoAAD7y9LABmyV9R5L-7DrMWgM8EbV3v29NWkw"><img src="./assets/certs/bserc.svg" alt="Bharat Space Summer Intern" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/details/certifications/"><img src="./assets/certs/udyam.svg" alt="UDYAM E-Cell IIITN" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/aditya-gupta-754832255/details/certifications/"><img src="./assets/certs/codingblocks.svg" alt="Coding Blocks Python Programming" width="32%" /></a>
+</p>
 
 ---
 
@@ -197,7 +120,7 @@
 - Currently **Research Intern @ IIT Gandhinagar** · Previously **IIIT-Delhi**, **ONGC**, **India Space Lab**, **IoTics Club IIITN**, and **CRISPR**.
 
 <details>
-  <summary><b>View full timeline</b></summary>
+  <summary><b>▸ View full timeline</b></summary>
   <br />
 
   | Role | Organization | Period |
@@ -216,21 +139,21 @@
 ### Detailed GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details and Activity Graph" width="96%" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details and Activity Graph" width="74%" />
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="47.5%" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Languages" width="47.5%" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="36.5%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Languages" width="36.5%" />
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per Language" width="47.5%" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time (IST)" width="47.5%" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per Language" width="36.5%" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time (IST)" width="36.5%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/og-adi">
-    <img src="https://streak-stats.demolab.com?user=og-adi&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Contribution Streak" />
+    <img src="https://streak-stats.demolab.com?user=og-adi&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Contribution Streak" width="46%" />
   </a>
 </p>
