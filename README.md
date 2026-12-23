@@ -46,14 +46,14 @@
 ### Achievements & Contributions
 
 <p align="center">
-  <img src="./assets/trophies.svg" alt="GitHub Achievements Leaderboard" width="76%" />
+  <img src="./assets/trophies.svg" alt="GitHub Achievements Leaderboard" width="100%" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" width="84%" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/og-adi/og-adi/output/github-snake-dark.svg" width="100%" />
   </picture>
 </p>
 
