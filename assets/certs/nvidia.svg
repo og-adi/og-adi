@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 98" width="286" height="98" role="img" aria-label="AI on Jetson Nano">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#151C26"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="95%" cy="5%" r="75%">
+      <stop offset="0%" stop-color="#76B900" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#76B900" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="284.5" height="96.5" rx="10" fill="url(#bg)" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="284.5" height="96.5" rx="10" fill="url(#glow)"/>
+  <rect x="14" y="0.75" width="44" height="2.4" rx="1.2" fill="#76B900"/>
+
+  <!-- Compact issuer monogram badge -->
+  <rect x="14" y="14" width="24" height="20" rx="5" fill="#76B900" fill-opacity="0.16" stroke="#76B900" stroke-opacity="0.55" stroke-width="0.9"/>
+  <text x="26" y="27.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#76B900">NV</text>
+
+  <!-- Issuer + date -->
+  <text x="45" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="600" letter-spacing="0.6" fill="#C9D1D9">NVIDIA</text>
+  <text x="272" y="27" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#8B949E">Jun 2026</text>
+
+  <!-- Certificate title -->
+  <text x="14" y="55" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#F0F6FC">AI on Jetson Nano</text>
+
+  <!-- Bottom credential line + open indicator -->
+  <text x="14" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#8B949E">Direct Verify · GPU / AI</text>
+  <rect x="224" y="67" width="48" height="19" rx="5" fill="#76B900" fill-opacity="0.14" stroke="#76B900" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="248" y="79.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="600" fill="#76B900">View ↗</text>
+</svg>
